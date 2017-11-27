@@ -1,1 +1,7 @@
-Welcome to the command-line-args wiki!
+## Usage Examples
+
+* [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example)
+* [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
+* [Custom type](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
+* [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
+* [Mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
