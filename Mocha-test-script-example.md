@@ -2,7 +2,7 @@ Demonstrates use in a mocha test script.
 
 ```js
 const assert = require('assert')
-const commandLineArgs = require('../')
+const commandLineArgs = require('command-line-args')
 
 /*
 enable partial parsing to prevent `UNKNOWN_OPTION` exceptions being thrown
