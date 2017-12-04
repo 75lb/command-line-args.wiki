@@ -1,8 +1,3 @@
-<a name="module_command-line-args"></a>
-
-## command-line-args
-<a name="exp_module_command-line-args--commandLineArgs"></a>
-
 ### commandLineArgs(optionDefinitions, [options]) ⇒ <code>object</code> ⏏
 Returns an object containing all options set on the command line. By default it parses the global  [`process.argv`](https://nodejs.org/api/process.html#process_process_argv) array.
 
