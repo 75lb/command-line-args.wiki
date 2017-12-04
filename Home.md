@@ -7,3 +7,7 @@
 * [Mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
 
 See [command-line-usage](https://github.com/75lb/command-line-usage) for information how to make a usage guide for your tool.
+
+## Documentation
+
+* API Reference
