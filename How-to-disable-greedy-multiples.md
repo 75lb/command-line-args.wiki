@@ -39,3 +39,33 @@ The two actions (`print` and `archive`) have been parsed as actions, which is co
 
     ```
     $ example one.js two.js --actions print archive
+
+2. Be specific where the `--files` list begins.
+
+    ```
+    $ example --actions print archive --files one.js two.js
+    ```
+
+3. Disable `greedy` parsing. If we set `greedy: false` on our `actions` option, like so...
+
+    ```js
+    const optionDefinitions = [
+      { name: 'files', multiple: true, defaultOption: true },
+      { name: 'actions', multiple: true, greedy: false }
+    ]
+    ```
+
+    ...then our user will need to specific the `--actions` option for each value added to the list, for example:
+
+    ```
+    $ example --actions print --actions archive one.js two.js
+    ```
+
+    Now our parsed `options` look correct.
+
+    ```
+    {
+      actions: [ 'print', 'archive' ],
+      files: [ 'one.js', 'two.js' ] }
+    }
+    ```
