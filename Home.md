@@ -10,4 +10,4 @@ See [command-line-usage](https://github.com/75lb/command-line-usage) for informa
 
 ## Documentation
 
-* API Reference
+* [API Reference](https://github.com/75lb/command-line-args/wiki/API-Reference)
