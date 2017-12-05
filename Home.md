@@ -2,7 +2,7 @@
 
 * [API reference](https://github.com/75lb/command-line-args/wiki/API-Reference)
 * [OptionDefinition reference](https://github.com/75lb/command-line-args/wiki/OptionDefinition-Reference)
-* [command-line option notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
+* [command-line notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 * See [command-line-usage](https://github.com/75lb/command-line-usage) for information how to make a usage guide for your tool.
 
 ## Usage Examples
