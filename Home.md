@@ -13,3 +13,4 @@
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
 * [How to handle ambiguity with multiples](https://github.com/75lb/command-line-args/wiki/How-to-handle-ambiguity-with-multiples)
+* [Projects using command-line-args](https://github.com/75lb/command-line-args/wiki/Projects-using-command-line-args)
