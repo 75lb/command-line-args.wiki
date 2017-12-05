@@ -12,5 +12,6 @@
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
+* [Ambiguous values](https://github.com/75lb/command-line-args/wiki/Ambiguous-values)
 * [How to handle ambiguity with multiples](https://github.com/75lb/command-line-args/wiki/How-to-handle-ambiguity-with-multiples)
 * [Projects using command-line-args](https://github.com/75lb/command-line-args/wiki/Projects-using-command-line-args)
