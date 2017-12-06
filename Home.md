@@ -16,3 +16,5 @@
 * [How to handle ambiguity with multiples](https://github.com/75lb/command-line-args/wiki/How-to-handle-ambiguity-with-multiples)
 * [Projects using command-line-args](https://github.com/75lb/command-line-args/wiki/Projects-using-command-line-args)
 * [Disable greedy multiples](https://github.com/75lb/command-line-args/wiki/Disable-greedy-multiples)
+* [Strict parsing](https://github.com/75lb/command-line-args/wiki/Strict-parsing)
+* Grouping
