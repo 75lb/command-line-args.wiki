@@ -1,5 +1,3 @@
-### Notation rules
-
 Notation rules for setting command-line options.
 
 * Argument order is insignificant. Whether you set `--example` at the beginning or end of the arg list makes no difference.
