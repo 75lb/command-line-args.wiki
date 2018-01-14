@@ -6,7 +6,7 @@
 * [OptionDefinition reference](https://github.com/75lb/command-line-args/blob/next/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 * [Multiples](https://github.com/75lb/command-line-args/wiki/multiples)
-* See [command-line-usage](https://github.com/75lb/command-line-usage) for information how to make a usage guide for your tool.
+* [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 ## Usage Examples
 
