@@ -14,7 +14,6 @@
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
 * [How to handle ambiguity with multiples](https://github.com/75lb/command-line-args/wiki/How-to-handle-ambiguity-with-multiples)
-* [Strict parsing](https://github.com/75lb/command-line-args/wiki/Strict-parsing)
 * Grouping
 
 ### Option Definitions
