@@ -17,10 +17,6 @@ const optionDefinitions = [
     multiple: true,
     defaultOption: true,
     type: filename => new FileDetails(filename)
-  },
-  { 
-    name: 'depth',
-    type: Number
   }
 ]
 
