@@ -1,4 +1,4 @@
-Ambiguity issues can arise in tools with two or more options accepting multiple values. Imagine we built a tool with the following option definitions.
+Ambiguity issues can arise where two or more `multiple` options are defined where one is the `defaultOption`. Imagine we built a tool with the following option definitions.
 
 ```js
 const commandLineArgs = require('command-line-args')
