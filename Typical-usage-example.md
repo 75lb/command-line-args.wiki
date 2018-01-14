@@ -15,7 +15,6 @@ const optionDefinitions = [
     name: 'src',
     type: String,
     multiple: true,
-    defaultOption: true,
     description: 'The input files to process',
     typeLabel: '<files>' },
   {
@@ -27,12 +26,12 @@ const optionDefinitions = [
   {
     name: 'log',
     alias: 'l',
-    type: Boolean,
+    type: String,
     description: 'info, warn or error'
   }
 ]
 
-const options = commandLineArgs(optionDefinitions)
+options = commandLineArgs(optionDefinitions)
 
 if (options.help) {
   const usage = commandLineUsage([
@@ -49,10 +48,12 @@ if (options.help) {
     }
   ])
   console.log(usage)
+} else {
+  console.log(options)
 }
 ```
 
-Example output.
+Example invocation.
 
 ```
 $ node typical.js --help
@@ -69,4 +70,20 @@ Options
   -l, --log            info, warn or error
 
   Project home: https://github.com/me/example
+```
+
+Another example invocation. 
+
+```
+$ node typical.js --src * -l info -t 100
+{ src:
+   [ 'LICENSE',
+     'README.md',
+     'index.js',
+     'lib',
+     'package-lock.json',
+     'package.json',
+     'test' ],
+  log: 'info',
+  timeout: 100 }
 ```
