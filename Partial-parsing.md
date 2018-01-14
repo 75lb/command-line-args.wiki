@@ -1,4 +1,4 @@
-By default, if the user sets an option without a valid [definition](#exp_module_definition--OptionDefinition) an `UNKNOWN_OPTION` exception is thrown. However, in some cases you may only be interested in a subset of the options wishing to pass the remainder to another library. See [here](https://github.com/75lb/command-line-args/blob/master/example/mocha.js) for a example showing where this might be necessary.
+By default, `commandLineArgs` will throw an exception if the user set an unexpected option or value. This is typically what we need, although there are times when need to be permissive - particularly when collecting args intended for a different application. For this, we have partial parsing.
 
 To enable partial parsing, set `partial: true` in the method options:
 
