@@ -5,6 +5,7 @@
 * [API reference](https://github.com/75lb/command-line-args/blob/next/doc/API.md)
 * [OptionDefinition reference](https://github.com/75lb/command-line-args/blob/next/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
+* [Multiples](https://github.com/75lb/command-line-args/wiki/multiples)
 * See [command-line-usage](https://github.com/75lb/command-line-usage) for information how to make a usage guide for your tool.
 
 ## Usage Examples
@@ -13,7 +14,6 @@
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
-* [How to handle ambiguity with multiples](https://github.com/75lb/command-line-args/wiki/How-to-handle-ambiguity-with-multiples)
 * Grouping
 
 ### Option Definitions
