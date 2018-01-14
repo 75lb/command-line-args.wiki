@@ -55,7 +55,7 @@ if (options.help) {
 Example output.
 
 ```
-$ node example/typical.js --help
+$ node typical.js --help
 
 Typical Example
 
