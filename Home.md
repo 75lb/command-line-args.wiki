@@ -13,7 +13,6 @@
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
-* [Ambiguous values](https://github.com/75lb/command-line-args/wiki/Ambiguous-values)
 * [How to handle ambiguity with multiples](https://github.com/75lb/command-line-args/wiki/How-to-handle-ambiguity-with-multiples)
 * [Strict parsing](https://github.com/75lb/command-line-args/wiki/Strict-parsing)
 * Grouping
