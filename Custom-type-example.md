@@ -18,7 +18,10 @@ const optionDefinitions = [
     defaultOption: true,
     type: filename => new FileDetails(filename)
   },
-  { name: 'depth', type: Number }
+  { 
+    name: 'depth',
+    type: Number
+  }
 ]
 
 const options = commandLineArgs(optionDefinitions)
