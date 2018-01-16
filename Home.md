@@ -5,7 +5,10 @@
 * [API reference](https://github.com/75lb/command-line-args/blob/next/doc/API.md)
 * [OptionDefinition reference](https://github.com/75lb/command-line-args/blob/next/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
-* [Multiples](https://github.com/75lb/command-line-args/wiki/multiples)
+* Multiples
+  * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
+  * [Lazy](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
+  * [Ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 ## Usage Examples
