@@ -56,5 +56,46 @@ $ node example.js --app git merge --squash -m My commit message
 
 This gives us the output we need but ambiguity problems will arise if we later add an `-m` option to our list of option definitions.
 
-### Method 3: use `stopAtFirstUnknown`
+### Method 3: use `stopAtFirstUnknown` with `--`
 
+Ambiguity issues can be avoided by using `stopAtFirstUnknown`.
+
+```js
+const commandLineArgs = require('command-line-args')
+const optionDefinitions = [
+  { name: 'app' },
+  { name: 'more', type: Boolean, alias: 'm' }
+]
+
+const options = commandLineArgs(optionDefinitions, { stopAtFirstUnknown: true })
+console.log(options)
+```
+
+In this case, we have an `-m` option defined potentially causing ambiguity issues as `-m` might also be passed as a value to `--args`. This issue is cancelled out by `stopAtFirstUnknown` which causes any arg including and beyond the first unknown to be added to `_unknown`. So, in this case our first `-m` correct sets the `more` option and our second `-m` is collected in the `_unknown` property.
+
+```
+$ node tmp/--.js --app git -m merge --squash -m My commit message
+{ _unknown: [ 'merge', '--squash', '-m', 'My', 'commit', 'message' ],
+  app: 'git',
+  more: true }
+```
+
+However, if the user changes the order of args passed making `-m` the first in the list of `--args` passed we have an ambiguity issue.
+
+```
+$ node example.js --app git -m -m My commit message
+/Users/lloyd/Documents/75lb/command-line-args/lib/option.js:41
+        throw err
+        ^
+
+ALREADY_SET: Singular option already set [more=true]
+```
+
+The way to avoid this and all remaining issues is to use the conventional `--` as the opening arg in the list of argument values you'd like the parser to ignore. The final command would look something like this. 
+
+```
+$ node example.js --app git -m -- merge --squash -m My commit message
+{ _unknown: [ '--', 'merge', '--squash', '-m', 'My', 'commit', 'message' ],
+  app: 'git',
+  more: true }
+```
