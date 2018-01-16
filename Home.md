@@ -18,8 +18,3 @@
 * [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example)
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
-* Grouping
-
-## Further
-
-* [Projects using command-line-args](https://github.com/75lb/command-line-args/wiki/Projects-using-command-line-args)
