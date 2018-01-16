@@ -9,19 +9,16 @@
   * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
   * [Lazy](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
   * [Ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
+* [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
+* [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 ## Usage Examples
 
 * [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example)
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
-* [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-mode-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
 * Grouping
-
-### Option Definitions
-
-* [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 
 ## Further
 
