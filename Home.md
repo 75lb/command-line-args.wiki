@@ -18,7 +18,7 @@ Some more detail and examples regarding the options you can pass to `commandLine
 
 ### Option definition options.
 
-Some examples of different option features.
+Some examples of various option definition features.
 
 * Multiples
   * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
