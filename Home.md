@@ -13,7 +13,7 @@ Some more detail and examples regarding the options you can pass to `commandLine
 
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [stopAtFirstUnknown](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
-  * Terminate parsing at the `--` arg
+  * [Terminate parsing at the `--` arg](https://github.com/75lb/command-line-args/wiki/Terminate-parsing-with-a-double-hypen)
   * Implement git-style command parsing.
 
 ### Option definition features
