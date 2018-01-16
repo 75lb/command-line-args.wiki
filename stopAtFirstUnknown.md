@@ -1,1 +1,1 @@
-adf
+If `true`, parsing will stop at the first unknown argument and the remaining arguments returned in `_unknown`.
