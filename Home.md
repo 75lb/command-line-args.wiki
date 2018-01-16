@@ -3,7 +3,7 @@
 ## Documentation
 
 * API reference
-  * [`commandLineArgs`](https://github.com/75lb/command-line-args/blob/next/doc/API.md)
+  * [`commandLineArgs(optionDefinitions, [options])`](https://github.com/75lb/command-line-args/blob/next/doc/API.md)
   * [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/next/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 
@@ -11,8 +11,8 @@
 
 Some more detail and examples regarding the options you can pass to `commandLineArgs`.
 
-* [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
-* [stopAtFirstUnknown](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
+* [`partial`](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
+* [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
   * [Terminate parsing at the `--` arg](https://github.com/75lb/command-line-args/wiki/Terminate-parsing-with-a-double-hypen)
   * Implement git-style command parsing.
 
