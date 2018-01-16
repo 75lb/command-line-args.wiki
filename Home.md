@@ -15,6 +15,7 @@ Some more detail and examples regarding the options you can pass to `commandLine
 * [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
   * [Terminate parsing at the `--` arg](https://github.com/75lb/command-line-args/wiki/Terminate-parsing-with-a-double-hypen)
   * Implement git-style command parsing.
+* [`camelCase`](https://github.com/75lb/command-line-args/wiki/camelCase)
 
 ### Option definition features
 
