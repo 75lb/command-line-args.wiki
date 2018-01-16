@@ -9,10 +9,12 @@
 
 ### Parse options
 
-Some examples of the options you can pass to `commandLineArgs`.
+Some more detail and examples regarding the options you can pass to `commandLineArgs`.
 
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [stopAtFirstUnknown](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
+  * Terminate parsing at the `--` arg
+  * Implement git-style command parsing.
 
 ### Option definition options.
 
