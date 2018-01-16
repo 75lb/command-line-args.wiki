@@ -16,7 +16,7 @@ Some more detail and examples regarding the options you can pass to `commandLine
   * Terminate parsing at the `--` arg
   * Implement git-style command parsing.
 
-### Option definition options.
+### Option definition features
 
 Some examples of various option definition features.
 
