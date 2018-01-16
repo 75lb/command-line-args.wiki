@@ -1,7 +1,3 @@
-## Greedy
-
-## Lazy
-
 ## Ambiguity
 
 Ambiguity issues can arise where two or more `multiple` options are defined where one is the `defaultOption`. Imagine we built a tool with the following option definitions.
