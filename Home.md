@@ -22,7 +22,6 @@
 ### Option Definitions
 
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
-* [Disable greedy multiples](https://github.com/75lb/command-line-args/wiki/Disable-greedy-multiples)
 
 ## Further
 
