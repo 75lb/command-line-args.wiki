@@ -12,6 +12,7 @@
 * [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
+* [stopAtFirstUnknown](https://github.com/75lb/stopAtFirstUnknown)
 
 ## Usage Examples
 
