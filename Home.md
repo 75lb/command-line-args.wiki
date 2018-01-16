@@ -27,7 +27,7 @@ Some examples of various option definition features.
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
 
-## Usage Examples
+### Other usage examples
 
 * [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example)
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
