@@ -5,14 +5,24 @@
 * [API reference](https://github.com/75lb/command-line-args/blob/next/doc/API.md)
   * [OptionDefinition reference](https://github.com/75lb/command-line-args/blob/next/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
+
+### Parse options
+
+Some examples of the options you can pass to `commandLineArgs`.
+
+* [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
+* [stopAtFirstUnknown](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
+
+### Option definition options.
+
+Some examples of different option features.
+
 * Multiples
   * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
   * [Lazy](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
   * [Ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
-* [Partial mode](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
-* [stopAtFirstUnknown](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
 
 ## Usage Examples
 
