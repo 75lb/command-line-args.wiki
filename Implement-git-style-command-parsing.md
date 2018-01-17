@@ -8,7 +8,7 @@ $ docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
 
 ### Example
 
-This is the full example script.
+This is the full example script. After each `commandLineArgs()` invocation, the `_unknown` list is used as input to the next invocation.
 
 ```js
 const commandLineArgs = require('command-line-args')
