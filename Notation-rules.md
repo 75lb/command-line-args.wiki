@@ -15,7 +15,7 @@ Notation rules for setting command-line options.
   * `-a -b -c`
   * `-abc`
 
-### Avoiding ambiguous Values
+### Avoiding ambiguous values
 
 Imagine you'd like to use an example app to search for the query `-f`.
 
