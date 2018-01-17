@@ -1,10 +1,8 @@
-**This Wiki is currently a WIP and intended for use with command-line-args version 5 (next).**
-
 ## Documentation
 
 * API reference
-  * [`commandLineArgs(optionDefinitions, [options])`](https://github.com/75lb/command-line-args/blob/next/doc/API.md)
-  * [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/next/doc/option-definition.md)
+  * [`commandLineArgs(optionDefinitions, [options])`](https://github.com/75lb/command-line-args/blob/master/doc/API.md)
+  * [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 
 ### Parse options
