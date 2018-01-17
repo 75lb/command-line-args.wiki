@@ -7,7 +7,7 @@
 
 ### Parse options
 
-More detail and examples regarding the options you can pass to `commandLineArgs`.
+More detail and examples regarding the options you can pass to [`commandLineArgs`](https://github.com/75lb/command-line-args/blob/master/doc/API.md).
 
 * [`partial`](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
