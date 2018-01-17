@@ -14,6 +14,7 @@ More detail and examples regarding the options you can pass to `commandLineArgs`
 * [`partial`](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
   * [Terminate parsing at the `--` arg](https://github.com/75lb/command-line-args/wiki/Terminate-parsing-with-a-double-hypen)
+  * [Implement command parsing (git-style)](https://github.com/75lb/command-line-args/wiki/Implement-command-parsing-(git-style)).
   * [Implement multiple command parsing (docker-style)](https://github.com/75lb/command-line-args/wiki/Implement-multiple-command-parsing-(docker-style)).
 * [`camelCase`](https://github.com/75lb/command-line-args/wiki/camelCase)
 
