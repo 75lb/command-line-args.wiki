@@ -33,7 +33,7 @@ if (mainOptions.command === 'run') {
   const runOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
   argv = runOptions._unknown
 
-  console.log('runOptions')
+  console.log('\nrunOptions')
   console.log('==========')
   console.log(runOptions)
 
@@ -43,7 +43,7 @@ if (mainOptions.command === 'run') {
   ]
   const targetOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
 
-  console.log('targetOptions')
+  console.log('\ntargetOptions')
   console.log('=============')
   console.log(targetOptions)
 }
@@ -57,11 +57,13 @@ mainOptions
 ===========
 { _unknown: [ '-d', 'centos', 'bash', '-c', 'yum', 'install', '-y', 'httpd' ],
   command: 'run' }
+
 runOptions
 ==========
 { _unknown: [ 'bash', '-c', 'yum', 'install', '-y', 'httpd' ],
   detached: true,
   target: 'centos' }
+
 targetOptions
 =============
 { _unknown: [ '-c', 'yum', 'install', '-y', 'httpd' ],
