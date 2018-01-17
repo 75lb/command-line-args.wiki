@@ -24,11 +24,13 @@ Examples of various option definition features.
 * Multiples
   * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
   * [Lazy](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
-  * [Ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
+  * [Avoiding ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 ### Other usage examples
+
+Miscellaneous other examples.
 
 * [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example)
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation-example)
