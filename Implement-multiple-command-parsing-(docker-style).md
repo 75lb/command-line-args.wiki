@@ -18,7 +18,7 @@ let optionDefinitions = [
   { name: 'command', type: String, defaultOption: true }
 ]
 const mainOptions = commandLineArgs(optionDefinitions, { stopAtFirstUnknown: true })
-let argv = mainOptions._unknown
+let argv = mainOptions._unknown || []
 
 console.log('mainOptions')
 console.log('===========')
@@ -31,7 +31,7 @@ if (mainOptions.command === 'run') {
     { name: 'target', type: String, defaultOption: true }
   ]
   const runOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
-  argv = runOptions._unknown
+  argv = runOptions._unknown || []
 
   console.log('\nrunOptions')
   console.log('==========')
