@@ -1,39 +1,48 @@
+We can use [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown) to parse an input `argv` array several times making complex scenarios possible.
+
+As an example we'll recreate the `docker run` command. The command line syntax for `docker` accepts not one but multiple commands (`run` in this example plus a second, arbitrary command to pass to the image).
+
+```
+$ docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
+```
+
+This is the full example script.
+
 ```js
-const commandLineArgs = require('../')
+const commandLineArgs = require('command-line-args')
 
-/* example <command> [options] target <command> [options] */
-/* $ docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...] */
-
-let argv = [ 'run', '-d', 'centos', 'bash', '-c', 'yum', 'install', '-y', 'httpd' ]
-
-/* first parse */
-
+/* first - parse the main command */
 let optionDefinitions = [
   { name: 'command', type: String, defaultOption: true }
 ]
-let options = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
-argv = options._unknown
+const mainOptions = commandLineArgs(optionDefinitions, { stopAtFirstUnknown: true })
+let argv = mainOptions._unknown
 
-console.error(require('util').inspect(options, { depth: 6, colors: true }))
-console.error('========')
+console.log('mainOptions')
+console.log('===========')
+console.log(mainOptions)
 
-/* second parse */
-optionDefinitions = [
-  { name: 'detached', alias: 'd', type: Boolean },
-  { name: 'target', type: String, defaultOption: true }
-]
-options = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
-argv = options._unknown
+/* second - parse the main command options */
+if (mainOptions.command === 'run') {
+  optionDefinitions = [
+    { name: 'detached', alias: 'd', type: Boolean },
+    { name: 'target', type: String, defaultOption: true }
+  ]
+  const runOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
+  argv = runOptions._unknown
 
-console.error(require('util').inspect(options, { depth: 6, colors: true }))
-console.error('========')
+  console.log('runOptions')
+  console.log('==========')
+  console.log(runOptions)
 
-/* third parse */
+  /* third - parse the command to run on the target image */
+  optionDefinitions = [
+    { name: 'target-command', type: String, defaultOption: true }
+  ]
+  const targetOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
 
-optionDefinitions = [
-  { name: 'target-command', type: String, defaultOption: true }
-]
-options = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
-
-console.error(require('util').inspect(options, { depth: 6, colors: true }))
+  console.log('targetOptions')
+  console.log('=============')
+  console.log(targetOptions)
+}
 ```
