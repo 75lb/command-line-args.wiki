@@ -6,6 +6,8 @@ As an example we'll recreate the `docker run` command. The command line syntax f
 $ docker run [OPTIONS] IMAGE[:TAG|@DIGEST] [COMMAND] [ARG...]
 ```
 
+### Example
+
 This is the full example script.
 
 ```js
@@ -45,4 +47,23 @@ if (mainOptions.command === 'run') {
   console.log('=============')
   console.log(targetOptions)
 }
+```
+
+Running this command produces the following output.
+
+```
+$ node example.js run -d centos bash -c yum install -y httpd
+mainOptions
+===========
+{ _unknown: [ '-d', 'centos', 'bash', '-c', 'yum', 'install', '-y', 'httpd' ],
+  command: 'run' }
+runOptions
+==========
+{ _unknown: [ 'bash', '-c', 'yum', 'install', '-y', 'httpd' ],
+  detached: true,
+  target: 'centos' }
+targetOptions
+=============
+{ _unknown: [ '-c', 'yum', 'install', '-y', 'httpd' ],
+  'target-command': 'bash' }
 ```
