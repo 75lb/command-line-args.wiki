@@ -9,7 +9,7 @@
 
 ### Parse options
 
-Some more detail and examples regarding the options you can pass to `commandLineArgs`.
+More detail and examples regarding the options you can pass to `commandLineArgs`.
 
 * [`partial`](https://github.com/75lb/command-line-args/wiki/Partial-parsing)
 * [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown)
@@ -19,7 +19,7 @@ Some more detail and examples regarding the options you can pass to `commandLine
 
 ### Option definition features
 
-Some examples of various option definition features.
+Examples of various option definition features.
 
 * Multiples
   * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
