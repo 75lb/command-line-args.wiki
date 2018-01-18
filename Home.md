@@ -1,6 +1,6 @@
 ## Documentation
 
-Get started by looking at the API documentation.
+Get started by looking at the API documentation. There are two things you need to learn - the `commandLineArgs` function (exported by this module) and the `OptionDefinition` class it accepts as input.
 
 * API reference
   * [`commandLineArgs(optionDefinitions, [options])`](https://github.com/75lb/command-line-args/blob/master/doc/API.md)
