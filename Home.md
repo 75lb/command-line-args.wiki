@@ -1,5 +1,7 @@
 ## Documentation
 
+Get started by looking at the API documentation.
+
 * API reference
   * [`commandLineArgs(optionDefinitions, [options])`](https://github.com/75lb/command-line-args/blob/master/doc/API.md)
   * [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md)
