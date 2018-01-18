@@ -5,6 +5,8 @@
   * [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 
+To try out command-line-args, following the instructions in [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example).
+
 ### Parse options
 
 More detail and examples regarding the options you can pass to [`commandLineArgs`](https://github.com/75lb/command-line-args/blob/master/doc/API.md).
