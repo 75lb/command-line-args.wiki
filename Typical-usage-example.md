@@ -1,5 +1,13 @@
 This example shows typical use alongside [command-line-usage](https://github.com/75lb/command-line-usage).
 
+First, install the packages. 
+
+```
+$ npm install command-line-args command-line-usage
+```
+
+Example source code. 
+
 ```js
 const commandLineArgs = require('command-line-args')
 const commandLineUsage = require('command-line-usage')
