@@ -3,7 +3,7 @@ We can use [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki
 As an example we'll recreate the `docker run` command. The command line syntax for `docker` accepts not one but multiple commands (`run` in this example plus a second, arbitrary command to pass to the image).
 
 ```
-$ docker run [options] <image> <sub-command> [options]
+$ docker <command> [options] <image> <sub-command> [options]
 ```
 
 ### Example
