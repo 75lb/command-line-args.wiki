@@ -46,16 +46,16 @@ The two actions (`print` and `archive`) have been parsed as actions, which is co
     $ example --actions print archive --files one.js two.js
     ```
 
-3. Disable `greedy` parsing. If we set `greedy: false` on our `actions` option, like so...
+3. Disable greedy parsing on one of the options, using [`lazyMultiple`](https://github.com/75lb/command-line-args/wiki/Lazy-multiples) instead.
 
     ```js
     const optionDefinitions = [
       { name: 'files', multiple: true, defaultOption: true },
-      { name: 'actions', multiple: true, greedy: false }
+      { name: 'actions', lazyMultiple: true }
     ]
     ```
 
-    ...then our user will need to specific the `--actions` option for each value added to the list, for example:
+    Now, our user will need to specific the `--actions` option for each value added to the list, for example:
 
     ```
     $ example --actions print --actions archive one.js two.js
