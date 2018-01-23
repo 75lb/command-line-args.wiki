@@ -26,8 +26,8 @@ More detail and examples regarding the options you can pass to [`commandLineArgs
 Examples of various option definition features.
 
 * Multiples
-  * [Greedy](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
-  * [Lazy](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
+  * [`multiple`](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
+  * [`lazyMultiple`](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
   * [Avoiding ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
 * [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
