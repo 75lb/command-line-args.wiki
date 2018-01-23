@@ -7,6 +7,7 @@ Get started by looking at the API documentation. There are two things you need t
   * [`OptionDefinition`](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md)
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation)
+* [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 To try out command-line-args, following the instructions in [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example).
 
@@ -30,7 +31,6 @@ Examples of various option definition features.
   * [`lazyMultiple`](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
   * [Avoiding ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
 * [`type`: using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
-* [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 ### Other usage examples
 
