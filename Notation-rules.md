@@ -1,7 +1,7 @@
 Notation rules for setting command-line options.
 
-* Argument order is insignificant. Whether you set `--example` at the beginning or end of the arg list makes no difference.
-* Options with a [type](#optiontype--function) of `Boolean` do not need to supply a value. Setting `--flag` or `-f` will set that option's value to `true`. This is the only [type](#optiontype--function) with special behaviour - all other `type` values act as setter functions.
+* Option order is insignificant. Whether you set `--example` at the beginning or end of the arg list makes no difference.
+* Options with a [type](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md#optiontype--function) of `Boolean` do not need to supply a value. Setting `--flag` or `-f` will set that option's value to `true`. This is the only [type](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md#optiontype--function) with special behaviour - all other `type` values act as setter functions.
 * Three ways to set an option value
   * `--option value`
   * `--option=value`
@@ -11,7 +11,7 @@ Notation rules for setting command-line options.
   * `--list one --list two --list three`
 * One way to set a list of values on options with [lazyMultiple](https://github.com/75lb/command-line-args/wiki/Lazy-multiples) set
   * `--list one --list two --list three`
-* Short options ([alias](#optionalias--string)) can be set in groups. The following are equivalent:
+* Short options ([alias](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md#optionalias--string)) can be set in groups. The following are equivalent:
   * `-a -b -c`
   * `-abc`
 
