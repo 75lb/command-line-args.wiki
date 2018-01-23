@@ -29,7 +29,7 @@ Examples of various option definition features.
   * [`multiple`](https://github.com/75lb/command-line-args/wiki/Greedy-multiples)
   * [`lazyMultiple`](https://github.com/75lb/command-line-args/wiki/Lazy-multiples)
   * [Avoiding ambiguity](https://github.com/75lb/command-line-args/wiki/Ambiguity-with-multiples)
-* [Using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
+* [`type`: using custom option types](https://github.com/75lb/command-line-args/wiki/Custom-type-example)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
 
 ### Other usage examples
