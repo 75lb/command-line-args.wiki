@@ -14,26 +14,24 @@ This is the full example script. After the first `commandLineArgs()` invocation,
 const commandLineArgs = require('command-line-args')
 
 /* first - parse the main command */
-let optionDefinitions = [
+const mainDefinitions = [
   { name: 'command', defaultOption: true }
 ]
-const mainOptions = commandLineArgs(optionDefinitions, { stopAtFirstUnknown: true })
-let argv = mainOptions._unknown || []
+const mainOptions = commandLineArgs(mainDefinitions, { stopAtFirstUnknown: true })
+const argv = mainOptions._unknown || []
 
-console.log('mainOptions')
-console.log('===========')
+console.log('mainOptions\n===========')
 console.log(mainOptions)
 
 /* second - parse the merge command options */
 if (mainOptions.command === 'merge') {
-  optionDefinitions = [
+  const mergeDefinitions = [
     { name: 'squash', type: Boolean },
-    { name: 'message', alias: 'm', type: String, multiple: true }
+    { name: 'message', alias: 'm' }
   ]
-  const mergeOptions = commandLineArgs(optionDefinitions, { argv })
+  const mergeOptions = commandLineArgs(mergeDefinitions, { argv })
 
-  console.log('\nmergeOptions')
-  console.log('==========')
+  console.log('\nmergeOptions\n============')
   console.log(mergeOptions)
 }
 ```
@@ -41,14 +39,13 @@ if (mainOptions.command === 'merge') {
 This command produces the following output.
 
 ```
-$ node example.js merge --squash -m This is my commit message
+$ node example.js merge --squash -m "This is my commit message"
 mainOptions
 ===========
-{ _unknown: [ '--squash', '-m', 'This', 'is', 'my', 'commit', 'message' ],
+{ _unknown: [ '--squash', '-m', 'This is my commit message' ],
   command: 'merge' }
 
 mergeOptions
-==========
-{ squash: true,
-  message: [ 'This', 'is', 'my', 'commit', 'message' ] }
+============
+{ squash: true, message: 'This is my commit message' }
 ```
