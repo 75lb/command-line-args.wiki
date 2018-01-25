@@ -1,6 +1,6 @@
-We can use [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown) to parse an input `argv` array several times making complex scenarios possible.
+We can use [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown) to parse an input `argv` array several times, making complex scenarios possible.
 
-As an example we'll recreate the `docker run` command. The command line syntax for `docker` accepts not one but multiple commands (`run` in this example plus a second, arbitrary command to pass to the image).
+As an example we'll recreate the `docker run` command. The command line syntax for `docker` accepts not one but multiple commands, in this form.
 
 ```
 $ docker <command> [options] <image> <sub-command> [options]
@@ -13,39 +13,36 @@ This is the full example script. After each `commandLineArgs()` invocation, the 
 ```js
 const commandLineArgs = require('command-line-args')
 
-/* first - parse the main command */
-let optionDefinitions = [
-  { name: 'command', type: String, defaultOption: true }
+/* first - parse the main command name */
+let mainDefinitions = [
+  { name: 'name', defaultOption: true }
 ]
-const mainOptions = commandLineArgs(optionDefinitions, { stopAtFirstUnknown: true })
-let argv = mainOptions._unknown || []
+const mainCommand = commandLineArgs(mainDefinitions, { stopAtFirstUnknown: true })
+let argv = mainCommand._unknown || []
 
-console.log('mainOptions')
-console.log('===========')
-console.log(mainOptions)
+console.log('mainCommand\n===========')
+console.log(mainCommand)
 
 /* second - parse the main command options */
-if (mainOptions.command === 'run') {
-  optionDefinitions = [
+if (mainCommand.name === 'run') {
+  const runDefinitions = [
     { name: 'detached', alias: 'd', type: Boolean },
-    { name: 'target', type: String, defaultOption: true }
+    { name: 'target', defaultOption: true }
   ]
-  const runOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
+  const runOptions = commandLineArgs(runDefinitions, { argv, stopAtFirstUnknown: true })
   argv = runOptions._unknown || []
 
-  console.log('\nrunOptions')
-  console.log('==========')
+  console.log('\nrunOptions\n==========')
   console.log(runOptions)
 
-  /* third - parse the command to run on the target image */
-  optionDefinitions = [
-    { name: 'target-command', type: String, defaultOption: true }
+  /* third - parse the sub-command  */
+  const subCommandDefinitions = [
+    { name: 'name', defaultOption: true }
   ]
-  const targetOptions = commandLineArgs(optionDefinitions, { argv, stopAtFirstUnknown: true })
+  const subCommand = commandLineArgs(subCommandDefinitions, { argv, stopAtFirstUnknown: true })
 
-  console.log('\ntargetOptions')
-  console.log('=============')
-  console.log(targetOptions)
+  console.log('\nsubCommand\n==========')
+  console.log(subCommand)
 }
 ```
 
@@ -53,10 +50,10 @@ Running this command produces the following output.
 
 ```
 $ node example.js run -d centos bash -c yum install -y httpd
-mainOptions
+mainCommand
 ===========
 { _unknown: [ '-d', 'centos', 'bash', '-c', 'yum', 'install', '-y', 'httpd' ],
-  command: 'run' }
+  name: 'run' }
 
 runOptions
 ==========
@@ -64,8 +61,8 @@ runOptions
   detached: true,
   target: 'centos' }
 
-targetOptions
-=============
+subCommand
+==========
 { _unknown: [ '-c', 'yum', 'install', '-y', 'httpd' ],
-  'target-command': 'bash' }
+  name: 'bash' }
 ```
