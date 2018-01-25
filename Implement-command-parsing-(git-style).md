@@ -1,6 +1,6 @@
-We can use [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown) to parse an input `argv` array several times making complex scenarios possible.
+We can use [`stopAtFirstUnknown`](https://github.com/75lb/command-line-args/wiki/stopAtFirstUnknown) to parse an input `argv` array several times, making complex scenarios possible.
 
-As an example we'll recreate the `git merge` command.
+As an example we'll recreate the `git merge` command, which has this form.
 
 ```
 $ git <command> [options]
