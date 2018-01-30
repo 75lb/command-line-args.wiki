@@ -2,7 +2,7 @@ A lazy multiple differs from a [greedy multiple](https://github.com/75lb/command
 
 ## Example
 
-Lazy multiples are useful in cases where specifying an option multiple times increases it's "strength" in some way. Here, we have a `--verbose` option which can be amplified by setting it multiple times. 
+Lazy multiples are useful in cases where specifying an option multiple times increases its "strength" in some way. Here, we have a `--verbose` option which can be amplified by setting it multiple times. 
 
 ```js
 const commandLineArgs = require('command-line-args')
