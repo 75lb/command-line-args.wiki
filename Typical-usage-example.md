@@ -39,7 +39,7 @@ const optionDefinitions = [
   }
 ]
 
-options = commandLineArgs(optionDefinitions)
+const options = commandLineArgs(optionDefinitions)
 
 if (options.help) {
   const usage = commandLineUsage([
