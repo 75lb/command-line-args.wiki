@@ -9,7 +9,7 @@ Get started by looking at the API documentation. There are two things you need t
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
 
-To try out command-line-args, following the instructions in [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example).
+To try out command-line-args, follow the instructions in [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example).
 
 ### Parse options
 
