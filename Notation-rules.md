@@ -11,7 +11,7 @@ Notation rules for setting command-line options.
   * `--list one --list two --list three`
 * One way to set a list of values on options with [lazyMultiple](https://github.com/75lb/command-line-args/wiki/Lazy-multiples) set
   * `--list one --list two --list three`
-* Short options ([alias](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md#optionalias--string)) can be set in groups. The following are equivalent:
+* Short options ([alias](https://github.com/75lb/command-line-args/blob/master/doc/option-definition.md#optionalias--string)) can be set in clusters. The following are equivalent:
   * `-a -b -c`
   * `-abc`
 
