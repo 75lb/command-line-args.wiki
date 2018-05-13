@@ -16,7 +16,7 @@ const options = commandLineArgs(optionDefinitions)
 console.log(options)
 ```
 
-In application code, you could set different levels of verbosity by counting the number of times the option was set.
+In application code, you could set a varying level of verbosity depending on how many times the option was set. For example, you could interpret `-vvv` to mean "very very verbose".
 
 ```
 $ node example.js -vvv
