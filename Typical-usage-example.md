@@ -52,7 +52,7 @@ if (options.help) {
       optionList: optionDefinitions
     },
     {
-      content: 'Project home: [underline]{https://github.com/me/example}'
+      content: 'Project home: {underline https://github.com/me/example}'
     }
   ])
   console.log(usage)
