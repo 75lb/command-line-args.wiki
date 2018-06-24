@@ -4,7 +4,7 @@ A common pattern with command line applications is to use `--` to terminate pars
 
 Say your command line application needs to collect two pieces of information - the name of a separate application and a list of arguments to run it with. We expect passing a list of program arguments (e.g. `-m My message` etc) to be problematic as some of the values passed may resemble options themselves, causing ambiguity issues.
 
-### Method 1: use `--option=value` notation
+### Potential solution 1: use `--option=value` notation
 ```js
 const commandLineArgs = require('command-line-args')
 const optionDefinitions = [
@@ -32,7 +32,7 @@ $ node example.js --app git --args merge --args=--squash --args=-m My commit mes
   args: [ 'merge', '--squash', '-m', 'My', 'commit', 'message' ] }
 ```
 
-### Method 2: use `partial: true`
+### Potential solution 2: use `partial: true`
 
 Another method is to use partial parsing, defining only the `--app` option and leaving everything else to be returned in `_unknown`.
 
@@ -56,7 +56,7 @@ $ node example.js --app git merge --squash -m My commit message
 
 This gives us the output we need, with our `app` name and application arguments grouped together under `_unknown` but ambiguity problems will arise if we later add an `-m` option to our list of option definitions.
 
-### Method 3: use `stopAtFirstUnknown` with `--`
+### Solution: use `stopAtFirstUnknown` with `--`
 
 Ambiguity issues can be avoided by using `stopAtFirstUnknown`.
 
