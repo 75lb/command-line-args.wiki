@@ -28,3 +28,5 @@ We have an ambiguity issue here: command-line-args will assume we are setting tw
 ```
 $ example --search=-f
 ```
+
+_Please note that `--option=value` notation is available for long options only (e.g. `--option`), not short options like `-o`._
