@@ -45,9 +45,9 @@ $ node dist.mjs --verbose
 
 ## Using rollup plugins
 
-You can also load the regular CommonJS module this way.
+You can also load the regular CommonJS module this way:
 
-```
+```js
 import commandLineArgs from 'command-line-args'
 ```
 
