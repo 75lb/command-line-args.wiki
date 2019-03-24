@@ -4,7 +4,7 @@ Install command-line-args.
 $ npm install command-line-args
 ```
 
-## No rollup plugins 
+## Create rollup bundle without plugins 
 
 Example script (save it as `index.mjs`). This example loads the command-line-args [ECM distribution](https://github.com/75lb/command-line-args/blob/master/dist/index.mjs).
 
@@ -43,7 +43,7 @@ $ node dist.mjs --verbose
 { verbose: true }
 ```
 
-## Using rollup plugins
+## Create rollup bundle using plugins 
 
 You can also load the regular CommonJS module this way:
 
