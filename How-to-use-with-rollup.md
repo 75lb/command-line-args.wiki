@@ -45,7 +45,7 @@ $ node dist.mjs --verbose
 
 ## Create rollup bundle using plugins 
 
-You can also load the regular CommonJS module this way:
+You can also load command-line-args as a CommonJS module this way:
 
 ```js
 import commandLineArgs from 'command-line-args'
