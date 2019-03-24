@@ -4,14 +4,68 @@ Install command-line-args.
 $ npm install command-line-args
 ```
 
-Load the ESM module directly (no rollup plugins required).
+## No rollup plugins 
+
+Example script (save it as `index.mjs`). This example loads the command-line-args [ECM distribution](https://github.com/75lb/command-line-args/blob/master/dist/index.mjs).
 
 ```js
 import commandLineArgs from './node_modules/command-line-args/dist/index.mjs'
+
+const optionDefinitions = [
+  { name: 'verbose', type: Boolean }
+]
+const options = commandLineArgs(optionDefinitions)
+console.log(options)
 ```
 
-Using [rollup-plugin-node-resolve](https://github.com/rollup/rollup-plugin-node-resolve) with [rollup-plugin-commonjs](https://github.com/rollup/rollup-plugin-commonjs) (see [here](https://github.com/rollup/rollup-plugin-node-resolve#using-with-rollup-plugin-commonjs) for an example), you can load the module like this.
+Example rollup config creating an ESM bundle (save as `rollup.config.js`).
 
 ```js
+export default {
+  input: 'index.mjs',
+  output: {
+    file: 'dist.mjs',
+    format: 'esm'
+  }
+}
+```
+
+Run rollup to create the bundle.
+
+```
+$ rollup -c rollup.config.js
+```
+
+Run the bundle.
+
+```
+$ node dist.mjs --verbose
+{ verbose: true }
+```
+
+## Using rollup plugins
+
+You can also load the regular CommonJS module this way.
+
+```
 import commandLineArgs from 'command-line-args'
+```
+
+Rollup config required to achieve this.
+
+```js
+import resolve from 'rollup-plugin-node-resolve'
+import commonjs from 'rollup-plugin-commonjs'
+
+export default {
+  input: 'index.mjs',
+  output: {
+    file: 'dist.mjs',
+    format: 'esm'
+  },
+  plugins: [
+    resolve(),
+    commonjs()
+  ]
+}
 ```
