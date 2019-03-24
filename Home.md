@@ -8,6 +8,8 @@ Get started by looking at the API documentation. There are two things you need t
 * [Notation rules](https://github.com/75lb/command-line-args/wiki/Notation-rules)
 * [Validation](https://github.com/75lb/command-line-args/wiki/Validation)
 * [Usage guide generator](https://github.com/75lb/command-line-usage)
+* [How to use with native ECMAScript modules](https://github.com/75lb/command-line-args/wiki/How-to-use-with-native-ECMAScript-modules)
+* [How to use with rollup](https://github.com/75lb/command-line-args/wiki/How-to-use-with-rollup)
 
 To try out command-line-args, follow the instructions in [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example).
 
