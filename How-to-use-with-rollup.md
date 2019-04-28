@@ -24,8 +24,8 @@ Example rollup config creating an ESM bundle (save as `rollup.config.js`).
 export default {
   input: 'index.mjs',
   output: {
-    file: 'dist.mjs',
-    format: 'esm'
+    file: 'dist.js',
+    format: 'cjs'
   }
 }
 ```
@@ -39,7 +39,7 @@ $ rollup -c rollup.config.js
 Run the bundle.
 
 ```
-$ node dist.mjs --verbose
+$ node dist.js --verbose
 { verbose: true }
 ```
 
@@ -60,8 +60,8 @@ import commonjs from 'rollup-plugin-commonjs'
 export default {
   input: 'index.mjs',
   output: {
-    file: 'dist.mjs',
-    format: 'esm'
+    file: 'dist.js',
+    format: 'cjs'
   },
   plugins: [
     resolve(),
