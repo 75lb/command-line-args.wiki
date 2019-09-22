@@ -6,7 +6,7 @@ First, install the packages.
 $ npm install command-line-args command-line-usage
 ```
 
-Example source code. 
+Example source code. The `description` and `typeLabel` properties in the `optionDefinitions` are consumed by command-line-usage only, not command-line-args.
 
 ```js
 const commandLineArgs = require('command-line-args')
