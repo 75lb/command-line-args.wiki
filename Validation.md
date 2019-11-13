@@ -1,4 +1,4 @@
-Command-line-args parses the command line but does not validate what was collected. The example below demonstrates how `commandLineArgs` output could be validated.
+Command-line-args parses the command line but does not validate what was collected. The example below demonstrates how `commandLineArgs` output could be validated (e.g. to verify required options were set).
 
 ## Validation Example
 
