@@ -40,4 +40,4 @@ Miscellaneous other examples.
 
 * [Typical usage](https://github.com/75lb/command-line-args/wiki/Typical-usage-example)
 * [Usage in a mocha test script](https://github.com/75lb/command-line-args/wiki/Mocha-test-script-example)
-* [How to implement a negating flag (--no-something)](https://github.com/75lb/command-line-args/wiki/How-to-implement-a-negating-flag-(--no-something))
+* [How to implement a negating flag](https://github.com/75lb/command-line-args/wiki/How-to-implement-a-negating-flag) (e.g. `--no-something`)
