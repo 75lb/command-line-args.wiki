@@ -6,7 +6,7 @@ $ npm install command-line-args
 
 ## Create bundle without rollup plugins 
 
-Example script (save it as `index.mjs`). This example loads the command-line-args [ECM distribution](https://github.com/75lb/command-line-args/blob/master/dist/index.mjs).
+Example script (save it as `index.mjs`). This example loads the command-line-args [ESM distribution](https://github.com/75lb/command-line-args/blob/master/dist/index.mjs).
 
 ```js
 import commandLineArgs from './node_modules/command-line-args/dist/index.mjs'
