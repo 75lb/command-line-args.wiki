@@ -7,10 +7,12 @@ Lazy multiples are useful in cases where specifying an option multiple times inc
 ```js
 const commandLineArgs = require('command-line-args')
 const optionDefinitions = [
-  name: 'verbose',
-  alias: 'v',
-  type: Boolean,
-  lazyMultiple: true
+  {
+    name: 'verbose',
+    alias: 'v',
+    type: Boolean,
+    lazyMultiple: true
+  }
 ]
 const options = commandLineArgs(optionDefinitions)
 console.log(options)
